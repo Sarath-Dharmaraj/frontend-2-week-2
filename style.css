@@ -1,0 +1,36 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  padding: 2%;
+  font-family: sans-serif;
+}
+
+input {
+  width: 100%;
+  padding: 0.4rem;
+  margin: 0.3rem 0;
+}
+
+p {
+  margin: 0.3rem 0;
+}
+
+.error {
+  color: red;
+}
+
+#success {
+  color: green;
+  display: none;
+}
+
+button {
+  margin-top: 0.5rem;
+  padding: 0.4rem 1rem;
+  cursor: pointer;
+}

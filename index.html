@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Login Form</title>
+    </head>
+    <body>
+        <form id="signup-form">
+            <label for="email">Email:</label> <br>
+            <input type="email" id="email" name="email" onchange="validateEmail()" placeholder="Example@email.com" required>
+            <p class="error"  id="email-error">Make sure email is more than 3 characters and has @ and a .</p>
+            <label for="password">Password:</label> <br>
+            <input type="password" id="password" name="password" onchange="validatePassword()" placeholder="Password" required>
+            <p class="error" id="pass-error">Make sure password is more than 8 characters</p>
+            <p id="success">All good to go!</p>
+            <button type="submit">Submit</button>
+        </form>
+        <script src="script.js"></script>
+    </body>
+</html>
